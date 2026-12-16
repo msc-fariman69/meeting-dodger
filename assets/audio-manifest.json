@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "source": "Original procedural synthesized sound effects; no external recordings or music.",
+  "format": {
+    "codec": "PCM signed 16-bit",
+    "sampleRate": 44100,
+    "channels": 1
+  },
+  "masterVolume": 0.65,
+  "assets": [
+    {
+      "id": "footstep-1",
+      "path": "assets/audio/footstep-1.wav",
+      "durationMs": 136,
+      "volume": 0.18,
+      "cooldownMs": 90,
+      "event": "alternating foot contact while running"
+    },
+    {
+      "id": "footstep-2",
+      "path": "assets/audio/footstep-2.wav",
+      "durationMs": 136,
+      "volume": 0.18,
+      "cooldownMs": 90,
+      "event": "alternating foot contact while running"
+    },
+    {
+      "id": "footstep-3",
+      "path": "assets/audio/footstep-3.wav",
+      "durationMs": 136,
+      "volume": 0.18,
+      "cooldownMs": 90,
+      "event": "alternating foot contact while running"
+    },
+    {
+      "id": "lane-switch",
+      "path": "assets/audio/lane-switch.wav",
+      "durationMs": 206,
+      "volume": 0.28,
+      "cooldownMs": 100,
+      "event": "successful lane change"
+    },
+    {
+      "id": "meeting-alert",
+      "path": "assets/audio/meeting-alert.wav",
+      "durationMs": 271,
+      "volume": 0.28,
+      "cooldownMs": 1000,
+      "event": "optional near obstacle alert, not on every spawn"
+    },
+    {
+      "id": "dodged",
+      "path": "assets/audio/dodged.wav",
+      "durationMs": 126,
+      "volume": 0.23,
+      "cooldownMs": 80,
+      "event": "obstacle passed and score incremented"
+    },
+    {
+      "id": "collision",
+      "path": "assets/audio/collision.wav",
+      "durationMs": 406,
+      "volume": 0.55,
+      "cooldownMs": 0,
+      "event": "unprotected collision"
+    },
+    {
+      "id": "focus-mode",
+      "path": "assets/audio/focus-mode.wav",
+      "durationMs": 396,
+      "volume": 0.43,
+      "cooldownMs": 0,
+      "event": "focus power-up collected"
+    },
+    {
+      "id": "coffee-boost",
+      "path": "assets/audio/coffee-boost.wav",
+      "durationMs": 486,
+      "volume": 0.43,
+      "cooldownMs": 0,
+      "event": "coffee power-up collected"
+    },
+    {
+      "id": "dnd-mode",
+      "path": "assets/audio/dnd-mode.wav",
+      "durationMs": 336,
+      "volume": 0.38,
+      "cooldownMs": 0,
+      "event": "DND power-up collected"
+    },
+    {
+      "id": "powerup-end",
+      "path": "assets/audio/powerup-end.wav",
+      "durationMs": 226,
+      "volume": 0.23,
+      "cooldownMs": 0,
+      "event": "active power-up expired"
+    },
+    {
+      "id": "game-over",
+      "path": "assets/audio/game-over.wav",
+      "durationMs": 826,
+      "volume": 0.36,
+      "cooldownMs": 0,
+      "event": "game over after collision"
+    },
+    {
+      "id": "new-record",
+      "path": "assets/audio/new-record.wav",
+      "durationMs": 796,
+      "volume": 0.44,
+      "cooldownMs": 0,
+      "event": "new best score on game over"
+    },
+    {
+      "id": "button-click",
+      "path": "assets/audio/button-click.wav",
+      "durationMs": 101,
+      "volume": 0.27,
+      "cooldownMs": 80,
+      "event": "UI button pressed"
+    }
+  ]
+}

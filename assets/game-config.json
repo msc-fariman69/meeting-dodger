@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "design": {
+    "width": 540,
+    "height": 960
+  },
+  "simulation": {
+    "stepMs": 16.666666666666668,
+    "maxFrameDeltaMs": 100
+  },
+  "projection": {
+    "vanishingX": 0.5,
+    "vanishingY": 0.32,
+    "playerY": 0.90,
+    "nearLaneCentersX": [
+      0.19,
+      0.5,
+      0.81
+    ],
+    "farScale": 0.08,
+    "nearObstacleSizePx": 156,
+    "playerSizePx": 310,
+    "exitDepth": 1.25
+  },
+  "player": {
+    "laneSwitchMs": 160,
+    "runFps": 14,
+    "collisionHalfLane": 0.38,
+    "collisionDepth": 1.0
+  },
+  "difficulty": {
+    "initialDepthPerSecond": 0.36,
+    "maxDepthPerSecond": 0.7,
+    "rampPerSecond": 0.003,
+    "initialSpawnGapSeconds": 1.65,
+    "minSpawnGapSeconds": 1.05,
+    "gapRampPerSecond": 0.005,
+    "firstSpawnDelaySeconds": 0.8,
+    "maxBlockedLanes": 1,
+    "minDecisionSeconds": 0.65
+  },
+  "powerups": {
+    "spawnChancePerRow": 0.22,
+    "time-out": { "durationMs": 5000, "speedMultiplier": 0.65 },
+    "safety-pass": { "durationMs": 8500 },
+    "focus-mode": {
+      "durationMs": 5000
+    },
+    "coffee-boost": {
+      "durationMs": 4000,
+      "speedMultiplier": 1.25
+    },
+    "dnd-mode": {
+      "durationMs": 3000
+    }
+  },
+  "effects": {
+    "maxActive": 24
+  },
+  "storage": {
+    "bestKey": "meeting-dodger:v1:best",
+    "muteKey": "meeting-dodger:v1:mute"
+  }
+}

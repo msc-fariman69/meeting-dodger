@@ -1,0 +1,21 @@
+{
+  "background": "assets/environment/office-corridor.png",
+  "referenceSize": {
+    "width": 900,
+    "height": 1600
+  },
+  "projection": {
+    "vanishingPoint": {
+      "x": 0.5,
+      "y": 0.32
+    },
+    "nearY": 0.86,
+    "nearLaneCentersX": [
+      0.23,
+      0.5,
+      0.77
+    ],
+    "laneCount": 3
+  },
+  "notes": "Normalized coordinates are initial calibration values, not runtime-tested. Render the illustration as a static backdrop and animate obstacles and optional perspective floor markings separately. The PNG is not a seamless scrolling tile."
+}

@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "source": "Existing approved-style concept asset board; cropped and alpha-masked.",
+  "assets": [
+    {
+      "id": "quick-sync",
+      "kind": "obstacles",
+      "path": "assets/obstacles/quick-sync.png",
+      "frameSize": {
+        "width": 256,
+        "height": 256
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.9375
+      },
+      "sourceCropSize": {
+        "width": 120,
+        "height": 126
+      },
+      "visualBounds": [
+        20,
+        16,
+        236,
+        240
+      ]
+    },
+    {
+      "id": "alignment",
+      "kind": "obstacles",
+      "path": "assets/obstacles/alignment.png",
+      "frameSize": {
+        "width": 256,
+        "height": 256
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.9375
+      },
+      "sourceCropSize": {
+        "width": 115,
+        "height": 122
+      },
+      "visualBounds": [
+        16,
+        22,
+        240,
+        240
+      ]
+    },
+    {
+      "id": "just-five-minutes",
+      "kind": "obstacles",
+      "path": "assets/obstacles/just-five-minutes.png",
+      "frameSize": {
+        "width": 256,
+        "height": 256
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.9375
+      },
+      "sourceCropSize": {
+        "width": 116,
+        "height": 132
+      },
+      "visualBounds": [
+        31,
+        16,
+        225,
+        240
+      ]
+    },
+    {
+      "id": "quick-call",
+      "kind": "obstacles",
+      "path": "assets/obstacles/quick-call.png",
+      "frameSize": {
+        "width": 256,
+        "height": 256
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.9375
+      },
+      "sourceCropSize": {
+        "width": 101,
+        "height": 131
+      },
+      "visualBounds": [
+        38,
+        16,
+        218,
+        240
+      ]
+    },
+    {
+      "id": "hotfix",
+      "kind": "obstacles",
+      "path": "assets/obstacles/hotfix.png",
+      "frameSize": {
+        "width": 256,
+        "height": 256
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.9375
+      },
+      "sourceCropSize": {
+        "width": 110,
+        "height": 115
+      },
+      "visualBounds": [
+        18,
+        16,
+        238,
+        240
+      ]
+    },
+    {
+      "id": "focus-mode",
+      "kind": "powerups",
+      "path": "assets/powerups/focus-mode.png",
+      "frameSize": {
+        "width": 256,
+        "height": 256
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.9375
+      },
+      "sourceCropSize": {
+        "width": 106,
+        "height": 90
+      },
+      "visualBounds": [
+        32,
+        16,
+        223,
+        240
+      ]
+    },
+    {
+      "id": "coffee-boost",
+      "kind": "powerups",
+      "path": "assets/powerups/coffee-boost.png",
+      "frameSize": {
+        "width": 256,
+        "height": 256
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.9375
+      },
+      "sourceCropSize": {
+        "width": 92,
+        "height": 99
+      },
+      "visualBounds": [
+        49,
+        16,
+        206,
+        240
+      ]
+    },
+    {
+      "id": "dnd-mode",
+      "kind": "powerups",
+      "path": "assets/powerups/dnd-mode.png",
+      "frameSize": {
+        "width": 256,
+        "height": 256
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.9375
+      },
+      "sourceCropSize": {
+        "width": 95,
+        "height": 99
+      },
+      "visualBounds": [
+        39,
+        16,
+        216,
+        240
+      ]
+    }
+  ]
+}
