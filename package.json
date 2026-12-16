@@ -1,1 +1,28 @@
-{"name":"meeting-dodger","version":"0.1.0","private":true,"type":"module","scripts":{"dev":"vite","build":"tsc --noEmit && vite build","preview":"vite preview","typecheck":"tsc --noEmit","test":"vitest run","test:core":"node scripts/test-core.mjs"},"dependencies":{"phaser":"3.90.0"},"devDependencies":{"typescript":"5.8.3","vite":"6.3.5","vitest":"3.2.4"},"engines":{"node":">=22.0.0"}}
+{
+    "name": "meeting-dodger",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc --noEmit && vite build",
+        "preview": "vite preview",
+        "typecheck": "tsc --noEmit",
+        "test": "vitest run",
+        "test:core": "node scripts/test-core.mjs",
+        "predeploy": "npm run build",
+        "deploy": "gh-pages -d dist --dotfiles"
+    },
+    "dependencies": {
+        "phaser": "3.90.0"
+    },
+    "devDependencies": {
+        "gh-pages": "^6.3.0",
+        "typescript": "5.8.3",
+        "vite": "6.3.5",
+        "vitest": "3.2.4"
+    },
+    "engines": {
+        "node": ">=22.0.0"
+    }
+}
