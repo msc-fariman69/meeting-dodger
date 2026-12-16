@@ -1,0 +1,27 @@
+node_modules/
+dist/
+*.local
+.core-test/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+coverage/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local references, agent instructions, and QA artifacts
+/references/
+/AGENTS.md
+/docs/verification/
+/docs/IMPLEMENTATION-REPORT.md
+/docs/CORE-TEST-RESULTS.txt

@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "source": "Extracted from existing concept asset board; manually cropped and alpha-masked.",
+  "assets": [
+    {
+      "id": "dust-puff",
+      "path": "assets/effects/dust-puff.png",
+      "width": 256,
+      "height": 256,
+      "visualBounds": [
+        17,
+        16,
+        239,
+        240
+      ],
+      "origin": {
+        "x": 0.5,
+        "y": 0.85
+      },
+      "suggestedDurationMs": 380,
+      "event": "ground dust"
+    },
+    {
+      "id": "speed-lines",
+      "path": "assets/effects/speed-lines.png",
+      "width": 256,
+      "height": 256,
+      "visualBounds": [
+        48,
+        16,
+        208,
+        240
+      ],
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "suggestedDurationMs": 220,
+      "event": "lane change"
+    },
+    {
+      "id": "impact-burst",
+      "path": "assets/effects/impact-burst.png",
+      "width": 256,
+      "height": 256,
+      "visualBounds": [
+        29,
+        16,
+        227,
+        240
+      ],
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "suggestedDurationMs": 280,
+      "event": "collision"
+    },
+    {
+      "id": "sparkle-stars",
+      "path": "assets/effects/sparkle-stars.png",
+      "width": 256,
+      "height": 256,
+      "visualBounds": [
+        49,
+        16,
+        206,
+        240
+      ],
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "suggestedDurationMs": 450,
+      "event": "power-up / score"
+    },
+    {
+      "id": "sweat-drops",
+      "path": "assets/effects/sweat-drops.png",
+      "width": 256,
+      "height": 256,
+      "visualBounds": [
+        50,
+        16,
+        205,
+        240
+      ],
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "suggestedDurationMs": 350,
+      "event": "near miss"
+    }
+  ]
+}

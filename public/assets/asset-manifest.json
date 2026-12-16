@@ -1,0 +1,729 @@
+{
+  "version": 1,
+  "urlBase": "import.meta.env.BASE_URL",
+  "assets": [
+    {
+      "id": "runner-poses",
+      "path": "assets/sprites/runner-poses.png",
+      "type": "image",
+      "width": 1774,
+      "height": 887,
+      "bytes": 1305233,
+      "sha256": "73486019763edc1918aa7050b0f066904889324b68fba08688d7aa79f4846ad2"
+    },
+    {
+      "id": "fallen-runner",
+      "path": "assets/ui/fallen-runner.png",
+      "type": "image",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1385748,
+      "sha256": "857f8f434d7c9a999748742bbcbeec74ad5677671cf8ef827f0300016b328cbd"
+    },
+    {
+      "id": "company-logo",
+      "path": "assets/ui/724.png",
+      "type": "image",
+      "width": 368,
+      "height": 182,
+      "bytes": 4939,
+      "sha256": "e131cce485547b2dbe8a4aac0c6db7d3357aeb6c2cbcc7365fdf2693be0f3b0f"
+    },
+    {
+      "id": "sfx:button-click",
+      "path": "assets/audio/button-click.wav",
+      "bytes": 8952,
+      "sha256": "aadde8d800dabb63c3361d38e7c216aa4d14b494240491d0264a64e7dda2581b",
+      "type": "audio",
+      "sampleRate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "durationMs": 101,
+      "peak": 16384
+    },
+    {
+      "id": "sfx:coffee-boost",
+      "path": "assets/audio/coffee-boost.wav",
+      "bytes": 42908,
+      "sha256": "9a6fef62e0e7439ec827d88fa7171f04b72805685f5d82e357700439e0f97dda",
+      "type": "audio",
+      "sampleRate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "durationMs": 486,
+      "peak": 21954
+    },
+    {
+      "id": "sfx:collision",
+      "path": "assets/audio/collision.wav",
+      "bytes": 35852,
+      "sha256": "5ae95a86fc1ada93cfc50a59991353c0f9f10ae87e89852704b4b1db50100e55",
+      "type": "audio",
+      "sampleRate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "durationMs": 406,
+      "peak": 23592
+    },
+    {
+      "id": "sfx:dnd-mode",
+      "path": "assets/audio/dnd-mode.wav",
+      "bytes": 29678,
+      "sha256": "e2733aa779b72aec1cc37b8fc45bf130a6fbe3952f750ccce2ec5ab39b90544c",
+      "type": "audio",
+      "sampleRate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "durationMs": 336,
+      "peak": 21954
+    },
+    {
+      "id": "sfx:dodged",
+      "path": "assets/audio/dodged.wav",
+      "bytes": 11156,
+      "sha256": "81fbaf1a41bb99431bd9106846ccc9863b18f019e40fa728319c8e59ca986dc6",
+      "type": "audio",
+      "sampleRate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "durationMs": 126,
+      "peak": 18350
+    },
+    {
+      "id": "sfx:focus-mode",
+      "path": "assets/audio/focus-mode.wav",
+      "bytes": 34970,
+      "sha256": "f46a29e2144b2479dd9e892e91a36c3732845f650b749b772c0046ed82ab7199",
+      "type": "audio",
+      "sampleRate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "durationMs": 396,
+      "peak": 21954
+    },
+    {
+      "id": "sfx:footstep-1",
+      "path": "assets/audio/footstep-1.wav",
+      "bytes": 12038,
+      "sha256": "dda360c0475e0e37b17213187d0adb5403113392112eabcb784f5cde0725e30b",
+      "type": "audio",
+      "sampleRate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "durationMs": 136,
+      "peak": 15728
+    },
+    {
+      "id": "sfx:footstep-2",
+      "path": "assets/audio/footstep-2.wav",
+      "bytes": 12038,
+      "sha256": "3d0505baca115620f48cde5198fde2853b159b9f241ab05cfb8c0e680a730af4",
+      "type": "audio",
+      "sampleRate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "durationMs": 136,
+      "peak": 15728
+    },
+    {
+      "id": "sfx:footstep-3",
+      "path": "assets/audio/footstep-3.wav",
+      "bytes": 12038,
+      "sha256": "08169002dcb9cc1300c30e4cbd0fcc1af44f8d9d05b8097431c009a5774319b9",
+      "type": "audio",
+      "sampleRate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "durationMs": 136,
+      "peak": 15728
+    },
+    {
+      "id": "sfx:game-over",
+      "path": "assets/audio/game-over.wav",
+      "bytes": 72896,
+      "sha256": "d4a17680d045f0d39dfc7bc5206c80083e80956ec383bebff4fdc75fa3bd9c28",
+      "type": "audio",
+      "sampleRate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "durationMs": 826,
+      "peak": 20316
+    },
+    {
+      "id": "sfx:lane-switch",
+      "path": "assets/audio/lane-switch.wav",
+      "bytes": 18212,
+      "sha256": "f3722a7e7a03bd6845c87cde71a144afe596e50b06bcf2205d2078f1eb45c116",
+      "type": "audio",
+      "sampleRate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "durationMs": 206,
+      "peak": 18022
+    },
+    {
+      "id": "sfx:meeting-alert",
+      "path": "assets/audio/meeting-alert.wav",
+      "bytes": 23944,
+      "sha256": "bf62fa9ef3ab1be27bf93dc730c69f2f55055d40fe5ac4485646fb6ed0042b82",
+      "type": "audio",
+      "sampleRate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "durationMs": 271,
+      "peak": 18350
+    },
+    {
+      "id": "sfx:new-record",
+      "path": "assets/audio/new-record.wav",
+      "bytes": 70250,
+      "sha256": "12678d13f60d85ac40a5ab5e879d4a37ff4df51165ce7d42d1e6f51006ed7600",
+      "type": "audio",
+      "sampleRate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "durationMs": 796,
+      "peak": 21954
+    },
+    {
+      "id": "sfx:powerup-end",
+      "path": "assets/audio/powerup-end.wav",
+      "bytes": 19976,
+      "sha256": "3d91d66ba199602180244f699fd174b4639fe21427310bb3e2d852b2a7669f28",
+      "type": "audio",
+      "sampleRate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "durationMs": 226,
+      "peak": 18022
+    },
+    {
+      "id": "dust-puff",
+      "path": "assets/effects/dust-puff.png",
+      "bytes": 65197,
+      "sha256": "00c78ebd3b647d91fb14bee44b6602564a7b6e512d6e1cfb402fbc951652a942",
+      "type": "image",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        17,
+        16,
+        239,
+        240
+      ]
+    },
+    {
+      "id": "impact-burst",
+      "path": "assets/effects/impact-burst.png",
+      "bytes": 56724,
+      "sha256": "cc1b86a8435d41f8e7c04be0b2e4cfadf335dd762bf740f39b9961eafbbfeb90",
+      "type": "image",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        29,
+        16,
+        227,
+        240
+      ]
+    },
+    {
+      "id": "sparkle-stars",
+      "path": "assets/effects/sparkle-stars.png",
+      "bytes": 38986,
+      "sha256": "0c674b2b68209c12e4ad4aa7f7b0559ad036f1054475317734ef08f654b55750",
+      "type": "image",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        49,
+        16,
+        206,
+        240
+      ]
+    },
+    {
+      "id": "speed-lines",
+      "path": "assets/effects/speed-lines.png",
+      "bytes": 45863,
+      "sha256": "7324ffbfcd5ec49ef82741e78ff7a4a484d3f07deb348692576fbebe6bd83ef1",
+      "type": "image",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        48,
+        16,
+        208,
+        240
+      ]
+    },
+    {
+      "id": "sweat-drops",
+      "path": "assets/effects/sweat-drops.png",
+      "bytes": 44398,
+      "sha256": "3f1f54374111fb772a80e968abf9ae95312ae5cf26fabe49c4dedeeba2c8066d",
+      "type": "image",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        50,
+        16,
+        205,
+        240
+      ]
+    },
+    {
+      "id": "office-corridor",
+      "path": "assets/environment/office-corridor.png",
+      "bytes": 1807037,
+      "sha256": "ccf1d095a2370a50d5882b8e067e92731d345513bae5f17af40e497400f68daa",
+      "type": "image",
+      "width": 900,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "id": "alignment",
+      "path": "assets/obstacles/alignment.png",
+      "bytes": 65091,
+      "sha256": "2ab7d8ae20a4f98f32d3befc396e39f3e0036b0e4f2fe68615a5251ae534e84d",
+      "type": "image",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        16,
+        22,
+        240,
+        240
+      ]
+    },
+    {
+      "id": "hotfix",
+      "path": "assets/obstacles/hotfix.png",
+      "bytes": 63014,
+      "sha256": "95091321011d335b4799f03174544d603dc6bb0b2cf9ef2af4f85e735599974c",
+      "type": "image",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        18,
+        16,
+        238,
+        240
+      ]
+    },
+    {
+      "id": "just-five-minutes",
+      "path": "assets/obstacles/just-five-minutes.png",
+      "bytes": 66967,
+      "sha256": "fc2fded29a17d97fee3742c8ac1cf9789e704bb9bcf7a32e7da22ac45c5e5784",
+      "type": "image",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        31,
+        16,
+        225,
+        240
+      ]
+    },
+    {
+      "id": "quick-call",
+      "path": "assets/obstacles/quick-call.png",
+      "bytes": 59113,
+      "sha256": "74a7599a40fe811ff29180edb6b3f629750fa3dce4d31236f6f70fb91f540dda",
+      "type": "image",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        38,
+        16,
+        218,
+        240
+      ]
+    },
+    {
+      "id": "quick-sync",
+      "path": "assets/obstacles/quick-sync.png",
+      "bytes": 71026,
+      "sha256": "18eddbdf78ecef7a21bacf694646fd5a9e363459b346c28e97df2bf27a8de88e",
+      "type": "image",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        20,
+        16,
+        236,
+        240
+      ]
+    },
+    {
+      "id": "coffee-boost",
+      "path": "assets/powerups/coffee-boost.png",
+      "bytes": 46824,
+      "sha256": "e409182759f11a97cb8988abe5f8c2eaef1ee18018a0db4dd0806f7e53886cc1",
+      "type": "image",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        49,
+        16,
+        206,
+        240
+      ]
+    },
+    {
+      "id": "dnd-mode",
+      "path": "assets/powerups/dnd-mode.png",
+      "bytes": 52660,
+      "sha256": "f6edc90c834c8159a6e8b3e1d1d66410400d4593763439309697c0ed5bf8d830",
+      "type": "image",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        39,
+        16,
+        216,
+        240
+      ]
+    },
+    {
+      "id": "focus-mode",
+      "path": "assets/powerups/focus-mode.png",
+      "bytes": 57173,
+      "sha256": "94a0430503dfa3e5fc28d52f83b5d64585b7b44921a47ccde1dffa2eb7ca3bc6",
+      "type": "image",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        32,
+        16,
+        223,
+        240
+      ]
+    },
+    {
+      "id": "run-spritesheet",
+      "path": "assets/sprites/run-spritesheet.png",
+      "bytes": 421772,
+      "sha256": "705f52f58af06460a7d614c4d43a02ed311afa590871f49d2e4293a7d0851630",
+      "type": "spritesheet",
+      "width": 1024,
+      "height": 512,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        46,
+        5,
+        960,
+        504
+      ],
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "frameCount": 8,
+      "frameRate": 8,
+      "origin": {
+        "x": 0.5,
+        "y": 0.96
+      },
+      "frameAlphaBounds": [
+        [
+          56,
+          6,
+          199,
+          251
+        ],
+        [
+          64,
+          5,
+          200,
+          251
+        ],
+        [
+          54,
+          5,
+          191,
+          251
+        ],
+        [
+          46,
+          5,
+          186,
+          250
+        ],
+        [
+          46,
+          5,
+          189,
+          248
+        ],
+        [
+          48,
+          5,
+          191,
+          245
+        ],
+        [
+          56,
+          5,
+          202,
+          245
+        ],
+        [
+          65,
+          5,
+          192,
+          243
+        ]
+      ]
+    },
+    {
+      "id": "badge-new-record",
+      "path": "assets/ui/badge-new-record.png",
+      "bytes": 64303,
+      "sha256": "c735d9e714f8f988f4105d530bec5d89d21e8a288c671ead208cc86853948ce7",
+      "type": "image",
+      "width": 175,
+      "height": 240,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        175,
+        240
+      ]
+    },
+    {
+      "id": "button-home",
+      "path": "assets/ui/button-home.png",
+      "bytes": 25415,
+      "sha256": "5642b5f5d0bb2a44624b064b950ca978d5975bfe8838dcbbf0d73f7b68968df3",
+      "type": "image",
+      "width": 160,
+      "height": 132,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        160,
+        132
+      ]
+    },
+    {
+      "id": "button-pause",
+      "path": "assets/ui/button-pause.png",
+      "bytes": 25363,
+      "sha256": "cefc20c07fa62390aefc60c6c6866fa18a1beab088f9207b32faf39d84ff6965",
+      "type": "image",
+      "width": 143,
+      "height": 160,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        143,
+        160
+      ]
+    },
+    {
+      "id": "button-play",
+      "path": "assets/ui/button-play.png",
+      "bytes": 40961,
+      "sha256": "4ff170b5a006ad7d6339c539df7d901fe6264bb239634befb1a288212a9b9b0b",
+      "type": "image",
+      "width": 300,
+      "height": 180,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        300,
+        180
+      ]
+    },
+    {
+      "id": "button-replay",
+      "path": "assets/ui/button-replay.png",
+      "bytes": 27689,
+      "sha256": "f2f9be209b52c42a415c2b6f6345ad6ffe7f296e9e48bdf51d9fe57031537f6e",
+      "type": "image",
+      "width": 129,
+      "height": 160,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        129,
+        160
+      ]
+    },
+    {
+      "id": "heading-game-over",
+      "path": "assets/ui/heading-game-over.png",
+      "bytes": 158040,
+      "sha256": "c98609ffbdcadad34719d5d319135c98e04c36dd955520d144ef4bda4fc8ffab",
+      "type": "image",
+      "width": 520,
+      "height": 246,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        520,
+        246
+      ]
+    },
+    {
+      "id": "player-game-over",
+      "path": "assets/ui/player-game-over.png",
+      "bytes": 109329,
+      "sha256": "aa6fe56bb347c46aca432054dd2fa9868df552c74e8e343725c216adb7b987b1",
+      "type": "image",
+      "width": 420,
+      "height": 167,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        420,
+        167
+      ]
+    },
+    {
+      "id": "player-start",
+      "path": "assets/ui/player-start.png",
+      "bytes": 284504,
+      "sha256": "ddfedaa3d6709a8d24197dbca7fdb1962383c9cca7d22df2a23f80d78f5fb917",
+      "type": "image",
+      "width": 301,
+      "height": 700,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        301,
+        700
+      ]
+    },
+    {
+      "id": "title-logo",
+      "path": "assets/ui/title-logo.png",
+      "bytes": 179518,
+      "sha256": "cfb42507c47ccdef1f79c0914cb020de9bbb6cf1ed21691188c4c544c90e024d",
+      "type": "image",
+      "width": 520,
+      "height": 287,
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        520,
+        287
+      ]
+    }
+  ]
+}

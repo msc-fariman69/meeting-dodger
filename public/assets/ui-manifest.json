@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "designResolution": {
+    "width": 540,
+    "height": 960
+  },
+  "textures": [
+    {
+      "id": "badge-new-record",
+      "path": "assets/ui/badge-new-record.png",
+      "width": 175,
+      "height": 240
+    },
+    {
+      "id": "button-home",
+      "path": "assets/ui/button-home.png",
+      "width": 160,
+      "height": 132
+    },
+    {
+      "id": "button-pause",
+      "path": "assets/ui/button-pause.png",
+      "width": 143,
+      "height": 160
+    },
+    {
+      "id": "button-play",
+      "path": "assets/ui/button-play.png",
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "button-replay",
+      "path": "assets/ui/button-replay.png",
+      "width": 129,
+      "height": 160
+    },
+    {
+      "id": "heading-game-over",
+      "path": "assets/ui/heading-game-over.png",
+      "width": 520,
+      "height": 246
+    },
+    {
+      "id": "player-game-over",
+      "path": "assets/ui/player-game-over.png",
+      "width": 420,
+      "height": 167
+    },
+    {
+      "id": "player-start",
+      "path": "assets/ui/player-start.png",
+      "width": 301,
+      "height": 700
+    },
+    {
+      "id": "title-logo",
+      "path": "assets/ui/title-logo.png",
+      "width": 520,
+      "height": 287
+    }
+  ],
+  "layout": {
+    "start": {
+      "title": [
+        270,
+        155
+      ],
+      "player": [
+        270,
+        470
+      ],
+      "play": [
+        270,
+        780
+      ]
+    },
+    "gameplay": {
+      "score": [
+        95,
+        55
+      ],
+      "best": [
+        445,
+        55
+      ],
+      "pause": [
+        490,
+        115
+      ],
+      "powerup": [
+        270,
+        118
+      ]
+    },
+    "paused": {
+      "resume": [
+        270,
+        480
+      ],
+      "home": [
+        270,
+        610
+      ]
+    },
+    "gameOver": {
+      "heading": [
+        270,
+        190
+      ],
+      "player": [
+        270,
+        390
+      ],
+      "score": [
+        270,
+        550
+      ],
+      "best": [
+        270,
+        610
+      ],
+      "replay": [
+        205,
+        770
+      ],
+      "home": [
+        335,
+        770
+      ]
+    }
+  },
+  "palette": {
+    "ink": "#2D2D2D",
+    "cream": "#FFF6E6",
+    "yellow": "#F6B13A",
+    "blue": "#3D5A8A",
+    "red": "#B3472E"
+  },
+  "copy": {
+    "start": "Just one more meeting... Run!",
+    "gameOver": "It was supposed to be just 5 minutes...",
+    "score": "dodged",
+    "best": "best"
+  },
+  "notes": "Coordinates are centers in design units, not tested. Buttons are visual assets; accessible labels and hit areas are runtime responsibilities."
+}
