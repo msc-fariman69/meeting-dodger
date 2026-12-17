@@ -11,6 +11,23 @@ const poses = [
 const steps = [3, 2, 1, 0, 1, 2];
 export const strideFrames = steps.length * 2;
 
+function namePatch(ctx: CanvasRenderingContext2D) {
+  ctx.beginPath();
+  ctx.roundRect(-57, -23, 114, 46, 7);
+  ctx.fillStyle = "#203554";
+  ctx.fill();
+  ctx.lineWidth = 4;
+  ctx.strokeStyle = "#241923";
+  ctx.stroke();
+  ctx.lineWidth = 2;
+  ctx.strokeStyle = "#ffd16b";
+  ctx.stroke();
+  ctx.fillStyle = "#fff8e9";
+  ctx.font = "bold 36px Arial, sans-serif";
+  ctx.textAlign = "center";
+  ctx.fillText("Mehdi", 0, 13, 102);
+}
+
 export function prepareCharacter(scene: Phaser.Scene) {
   const textures = scene.textures;
   if (textures.exists("stride-forward")) return;
@@ -66,23 +83,23 @@ export function prepareCharacter(scene: Phaser.Scene) {
       neck + 2,
     );
     ctx.restore();
-    if (reflected) {
-      // Preserve the reading direction of the print inside the leather panel.
-      ctx.scale(-1, 1);
-      ctx.drawImage(
-        sheet,
-        center - 50,
-        printY - 19,
-        100,
-        38,
-        -50,
-        printY - 862,
-        100,
-        38,
-      );
-    }
+    // Print after mirroring so the letters always read left to right.
+    if (reflected) ctx.scale(-1, 1);
+    ctx.translate(0, printY - 843);
+    namePatch(ctx);
     ctx.restore();
     atlas.add(frame, 0, x, y, 192, 272);
   }
   atlas.refresh();
+
+  const pose = textures.get("fallen-runner").getSourceImage() as HTMLImageElement;
+  const fallen = textures.createCanvas("fallen-personalized", pose.width, pose.height)!;
+  const ctxFallen = fallen.context;
+  ctxFallen.drawImage(pose, 0, 0);
+  // Follow the foreshortened upper panel on the fallen backpack.
+  ctxFallen.save();
+  ctxFallen.transform(1.35, 0.055, -1.05, 1.18, 710, 374);
+  namePatch(ctxFallen);
+  ctxFallen.restore();
+  fallen.refresh();
 }

@@ -332,10 +332,7 @@ class Load extends Phaser.Scene {
 }
 
 function brand(scene: Phaser.Scene, y: number) {
-  const shape = scene.add.graphics();
-  shape.fillStyle(0x30202a).fillRoundedRect(204, y - 32, 132, 69, 24);
-  shape.fillStyle(0xfffcf4).fillRoundedRect(207, y - 29, 126, 60, 21);
-  fit(scene, "company-logo", 270, y, 91, 45);
+  fit(scene, "developer-icon", 270, y, 98, 65);
 }
 class Menu extends Phaser.Scene {
   constructor() {
@@ -953,7 +950,7 @@ class GameOver extends Phaser.Scene {
     backdrop(this, true);
     fit(this, "heading-game-over", 270, 182, 428, 186).setAngle(-3);
     brand(this, 62);
-    const hero = fit(this, "fallen-runner", 270, 366, 486, 324);
+    const hero = fit(this, "fallen-personalized", 270, 366, 486, 324);
     fit(this, "sweat-drops", 459, 355, 46, 46).setAngle(20);
     if (!reducedMotion())
       this.tweens.add({

@@ -1,7 +1,7 @@
 # Game Design Document — Meeting Dodger (MVP v1)
 
 ## Vision
-A humorous, short-session, portrait web endless runner set in a fictionalized 724 office. The player, an illustrated office runner, escapes unexpected meetings and interruptions. The visual direction is hand-drawn 2D comic art with perspective depth, not a real 3D game. Tagline: “Just one more meeting... Run!”
+A humorous, short-session, portrait web endless runner set in a software development office. The player, an illustrated office runner, escapes unexpected meetings and interruptions. The visual direction is hand-drawn 2D comic art with perspective depth, not a real 3D game. Tagline: “Just one more meeting... Run!”
 
 ## Core loop
 Start → automatic run → switch between three lanes to avoid meeting hazards → collect optional power-ups → increasing difficulty → collision ends run → score/best → replay. There is no finite win condition. One unprotected hit ends the run; no lives/health system even if shown in older concept art. No jump, slide, multiplayer, backend, login, online leaderboard or monetization.
@@ -24,4 +24,4 @@ Quick Sync, Alignment, Just 5 Mins!, Quick Call, Hotfix. These five hazards hold
 Start slow, then increase speed and shorten spawn gaps with caps. Spawn at most one obstacle per row for MVP. Keep gaps fair at maximum boosted speed. No unfair instant losses or unavoidable rows. Humor is about familiar work situations, not targeting real colleagues. Use “Meeting Got You!” and “It was supposed to be just 5 minutes...” on loss. English UI as in reference art.
 
 ## Screens
-Loading: 724 mark and progress. Start: 724 mark, title, character, tagline, play, mute; Gameplay: score/best, pause, power-up countdown, corridor; Pause: resume/home/mute, freeze run; Game over: 724 mark, heading, fallen character, score/best, replay/home, record badge if earned.
+Loading: developer badge and progress. Start: developer badge, title, character, tagline, play, mute; Gameplay: score/best, pause, power-up countdown, corridor; Pause: resume/home/mute, freeze run; Game over: developer badge, heading, fallen character, score/best, replay/home, record badge if earned.

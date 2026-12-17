@@ -21,13 +21,13 @@
       "sha256": "857f8f434d7c9a999748742bbcbeec74ad5677671cf8ef827f0300016b328cbd"
     },
     {
-      "id": "company-logo",
-      "path": "assets/ui/724.png",
+      "id": "developer-icon",
+      "path": "assets/ui/developer.svg",
       "type": "image",
-      "width": 368,
-      "height": 182,
-      "bytes": 4939,
-      "sha256": "e131cce485547b2dbe8a4aac0c6db7d3357aeb6c2cbcc7365fdf2693be0f3b0f"
+      "width": 192,
+      "height": 128,
+      "bytes": 504,
+      "sha256": "0deebe346883de585ff2b76ea241e447652d522e5c48b89185839c2659e97bed"
     },
     {
       "id": "sfx:button-click",
